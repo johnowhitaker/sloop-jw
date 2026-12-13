@@ -14,6 +14,12 @@ On Apple Silicon with Node, uv and Xcode command line tools, run `tools/setup-ma
 
 Run `.venv/bin/python examples/tide.py --play` in normal SLOOP mode. This stops transport, **replaces slot 8 on all five tracks**, changes sounds and mix levels, then starts a four-bar loop at 72 BPM. Try D, F, G, A and C over the D pedal and the C bass in bar three. Use the [field guide](https://johnowhitaker.github.io/sloop-jw/editor.html#guide) for mutes, fills and saving a variation.
 
+### The Well-Tempered Acid Test · 40 bars in D minor
+
+[The score](examples/acid_test.py) moves from clav and chapel organ through a 303 episode, a B♭–A–C–B signature over choir, a bass-led stretto and a D major close. At 114 BPM the ten song lines take about 84 seconds.
+
+Run `.venv/bin/python examples/acid_test.py --install` with the FM-1 in normal mode. **This replaces all eight slots and saves the project.** The script first copies the working project to build/history, then checks all 40 patterns and the stored project before playback. Keep important copies outside build/. After reopening the project, go to TRACKS and hold SAVE while tapping white key 13 to enable SONG if needed. Tap PLAY.
+
 ## Original SLOOP 3 notes and upstream links
 
 # SLOOP 3
