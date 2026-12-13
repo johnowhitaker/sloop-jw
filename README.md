@@ -4,6 +4,12 @@
 
 Independent FM-1 fork based on SLOOP 3.4.4 beta. The first test firmware identifies itself as **3.4.4jw1**. The musical controls and audio engine are unchanged from 3.4.4. The installer embeds our own build. Use Chrome or Edge and m-bootloader MIDI MODE. Third-party firmware carries a risk of data loss or a failed boot.
 
+## Play over USB MIDI
+
+[Setup, pattern format, undo and firmware workflow](AGENTS.md) · [Example pattern](examples/pulse.json)
+
+On Apple Silicon with Node, uv and Xcode command line tools, run `tools/setup-mac.sh` once. With the FM-1 in normal mode try `./jw info`, `./jw get 1` and `./jw sound 1`. For example, `./jw put 1 examples/pulse.json --slot 8` replaces synth 1 pattern 8 and verifies the notes over USB. Use SAVE on the device to keep your changes.
+
 ## Original SLOOP 3 notes and upstream links
 
 # SLOOP 3

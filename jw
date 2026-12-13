@@ -1,0 +1,17 @@
+#!/bin/bash
+set -euo pipefail
+root=$(cd "$(dirname "$0")" && pwd)
+case "${1:-}" in
+    build|site)
+        cd "$root"
+        export PATH="$root/.venv/bin:$PATH"
+        INSTALLER_E2E=${INSTALLER_E2E:-0} EDITOR_E2E=${EDITOR_E2E:-0} fw/build.sh
+        if [[ "$1" == site ]]; then
+            cp build/fw/installer-fm1.html index.html
+            cp build/fw/editor.html editor.html
+        fi ;;
+    flash)
+        cd "$root"
+        exec caffeinate -i .venv/bin/python -u tools/jw.py "$@" ;;
+    *) exec "$root/.venv/bin/python" "$root/tools/jw.py" "$@" ;;
+esac
