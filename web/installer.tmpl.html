@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Install SLOOP 3 · public beta · M-VAVE FM-1</title>
+<title>Install SLOOP JW · public beta · M-VAVE FM-1</title>
 <meta name="description" content="Install SLOOP 3, the free groovebox firmware for the M-VAVE FM-1, from your browser in a few guided steps.">
 <meta name="theme-color" content="#0f1014">
 <link rel="icon" href="data:image/png;base64,__MARK__">
@@ -165,9 +165,9 @@ footer a{color:var(--ink2)}
 <span class="badge beta" data-t="beta">Public beta</span><span class="badge ver">v__VERSION__</span>
 <nav aria-label="Links">
 <a class="opt" href="https://github.com/isod89/sloop3-fm1/blob/main/docs/GUIDE.md" data-t="navGuide">Guide</a>
-<a class="opt" href="https://isod89.github.io/sloop3-fm1/editor.html" data-t="navEditor">Web editor</a>
+<a class="opt" href="editor.html" data-t="navEditor">Web editor</a>
 <a class="opt" href="#help" data-t="navHelp">Help</a>
-<a class="opt" href="https://github.com/isod89/sloop3-fm1/issues/new/choose" data-t="navBug">Report a bug</a>
+<a class="opt" href="https://github.com/johnowhitaker/sloop-jw/issues/new/choose" data-t="navBug">Report a bug</a>
 <div class="lang" role="group" aria-label="Language"><button id="lang-en" aria-pressed="true">EN</button><button id="lang-fr" aria-pressed="false">FR</button></div>
 </nav>
 </div><div class="stripe"></div></header>
@@ -176,7 +176,8 @@ footer a{color:var(--ink2)}
 <section class="hero">
 <div>
 <span class="badge beta" data-t="heroBadge">Public beta · free</span>
-<h1 data-t="heroTitle">Install <span>SLOOP 3</span> on your FM-1</h1>
+<a href="https://github.com/johnowhitaker/sloop-jw">Independent SLOOP 3 fork · JW __VERSION__ · Source</a>
+<h1 data-t="heroTitle">Install <span>SLOOP JW</span> on your FM-1</h1>
 <p class="lead" data-t="heroLead">SLOOP 3 turns the M-VAVE FM-1 into a complete groovebox: drums, bass, chords, melodies and effects, with a sequencer that loops it all. This page installs it for you, step by step, right from your browser.</p>
 <ul class="facts">
 <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-t="fact1">About 10 minutes the first time, 1 minute to update</span></li>
@@ -210,7 +211,7 @@ footer a{color:var(--ink2)}
 <div class="eyebrow" data-t="e1">Step 1 of 5</div>
 <h2 id="h1" data-t="h1">Before you start</h2>
 <p class="sub" data-t="s1">SLOOP 3 is new. Here is what to expect, and what you need.</p>
-<div class="note warn"><b data-t="betaT">SLOOP 3 is a public beta</b><span data-t="betaB">It was rewritten from scratch: a new sound engine, a new sequencer, a new interface. It is being tested on real FM-1s right now, so you may meet bugs. Keep backups, and don't rely on it on stage yet. When something goes wrong, <a href="https://github.com/isod89/sloop3-fm1/issues/new/choose">tell us</a>: every report makes it better.</span></div>
+<div class="note warn"><b data-t="betaT">SLOOP 3 is a public beta</b><span data-t="betaB">It was rewritten from scratch: a new sound engine, a new sequencer, a new interface. It is being tested on real FM-1s right now, so you may meet bugs. Keep backups, and don't rely on it on stage yet. When something goes wrong, <a href="https://github.com/johnowhitaker/sloop-jw/issues/new/choose">tell us</a>: every report makes it better.</span></div>
 <div class="note info"><b data-t="stableT">Prefer the tried and tested version?</b><span data-t="stableB">SLOOP 2.8 stays available on its own page: <a href="https://isod89.github.io/sloop-fm1/">isod89.github.io/sloop-fm1</a>. SLOOP 3 never changes SLOOP 2.8's data, so you can go back at any time with your backup.</span></div>
 <h3 data-t="needT">You need</h3>
 <ul>
@@ -218,7 +219,7 @@ footer a{color:var(--ink2)}
 <li data-t="need2"><b>Chrome</b> or <b>Edge</b> on Windows, macOS, Linux or ChromeOS (or Chrome on Android).</li>
 <li data-t="need3">The FM-1 powered by USB the whole time.</li>
 </ul>
-<div class="note"><b data-t="upT">Updating from SLOOP 3.0 to 3.3.4?</b><span data-t="upB">Since 3.3.5 the FM-1 keeps one project, with room for the fullest one. At the first start, the newest of your 8 projects is kept. <b>Before you install:</b> open the <a href="https://isod89.github.io/sloop3-fm1/editor.html">web editor</a>, Projects, <b>BACK UP EVERYTHING</b>. The editor puts any of them back later.</span></div>
+<div class="note"><b data-t="upT">Updating from SLOOP 3.0 to 3.3.4?</b><span data-t="upB">Since 3.3.5 the FM-1 keeps one project, with room for the fullest one. At the first start, the newest of your 8 projects is kept. <b>Before you install:</b> open the <a href="editor.html">web editor</a>, Projects, <b>BACK UP EVERYTHING</b>. The editor puts any of them back later.</span></div>
 <label class="check"><input type="checkbox" id="ok1"><span data-t="ack">I understand that SLOOP 3 is a beta, that I install it at my own risk, and that I'll keep a backup of my FM-1.</span></label>
 <div class="foot"><span class="dim small" data-t="time1">The whole install: about 10 minutes the first time.</span><div class="right"><button class="btn primary" id="n1" disabled data-t="cont">Continue</button></div></div>
 </section>
@@ -324,9 +325,9 @@ footer a{color:var(--ink2)}
 <div class="card"><b data-t="f3T">Play live</b><p data-t="f3B">Hold <kbd>FX</kbd> and play a key: an effect. Hold <kbd>HOME</kbd>: open, new, save light up.</p></div>
 </div>
 <div class="buttons" style="display:flex;flex-wrap:wrap;gap:10px">
-<a class="btn primary" href="https://isod89.github.io/sloop3-fm1/editor.html" data-t="openEd">Open the web editor</a>
+<a class="btn primary" href="editor.html" data-t="openEd">Open the web editor</a>
 <a class="btn" href="https://github.com/isod89/sloop3-fm1/blob/main/docs/GUIDE.md" data-t="readGuide">Read the guide</a>
-<a class="btn" href="https://github.com/isod89/sloop3-fm1/issues/new/choose" data-t="report">Report a bug</a>
+<a class="btn" href="https://github.com/johnowhitaker/sloop-jw/issues/new/choose" data-t="report">Report a bug</a>
 </div>
 <div class="note info"><b data-t="from28T">Coming from SLOOP 2.8?</b><span data-t="from28B">At its first start, SLOOP 3 opens what SLOOP 2.8 left: your sections become patterns, and your presets, favourites, samples, SYN kits, FM6 bank and settings come along. SLOOP 2.8's data is only read, never written.</span></div>
 </section>
@@ -337,7 +338,7 @@ footer a{color:var(--ink2)}
 
 <section class="help" id="help">
 <h2 data-t="helpT">Help</h2>
-<p class="dim" data-t="helpS">The answers to what can go wrong. Still stuck? <a href="https://github.com/isod89/sloop3-fm1/issues/new/choose">Ask in the issues</a>.</p>
+<p class="dim" data-t="helpS">The answers to what can go wrong. Still stuck? <a href="https://github.com/johnowhitaker/sloop-jw/issues/new/choose">Ask in the issues</a>.</p>
 <div class="faq">
 <details><summary data-t="q1">“No FM-1 found”</summary><div data-t="a1">Check that the FM-1 shows MIDI MODE (step 3), and that the cable carries data: try another cable or USB port, without a hub. Close other apps that use MIDI (M-UPGRADE, editors, music software), then click Connect again.</div></details>
 <details><summary data-t="q2">“The FM-1 is running a firmware”</summary><div data-t="a2">It started SLOOP, or another firmware, instead of the menu. Switch it off, then on while holding <kbd>PLAY</kbd> about a second. If no menu appears, m-bootloader isn't installed yet (step 2).</div></details>
@@ -386,7 +387,7 @@ en: {
   left: '{s} left', kb: '{a} of {b} KB', bakNone: 'Not made here (you have one from M-Flasher)', bakFile: 'Saved: {n}',
   leave: 'SLOOP 3 is being installed. Leaving now interrupts it.', hidden: 'Keep this tab in front while installing: browsers slow down background tabs.',
   chkBrowser: 'Chrome or Edge', chkMidi: 'Web MIDI', chkSecure: 'Secure page', chkNo: 'not available',
-  block: '<b>This browser can\'t install SLOOP 3.</b> Open this page in <b>Chrome</b> or <b>Edge</b> on a computer (or Chrome on Android): <code>https://isod89.github.io/sloop3-fm1/</code>',
+  block: '<b>This browser can\'t install SLOOP 3.</b> Open this page in <b>Chrome</b> or <b>Edge</b> on a computer (or Chrome on Android): <code>https://johnowhitaker.github.io/sloop-jw/</code>',
   beta: 'Public beta', navGuide: 'Guide', navEditor: 'Web editor', navHelp: 'Help', navBug: 'Report a bug'
 },
 fr: {
@@ -410,20 +411,20 @@ fr: {
   left: 'encore {s}', kb: '{a} sur {b} Ko', bakNone: 'Pas faite ici (tu en as une de M-Flasher)', bakFile: 'Enregistrée : {n}',
   leave: 'SLOOP 3 est en cours d\'installation. Quitter maintenant l\'interrompt.', hidden: 'Garde cet onglet au premier plan pendant l\'installation : les navigateurs ralentissent les onglets en arrière-plan.',
   chkBrowser: 'Chrome ou Edge', chkMidi: 'Web MIDI', chkSecure: 'Page sécurisée', chkNo: 'indisponible',
-  block: '<b>Ce navigateur ne peut pas installer SLOOP 3.</b> Ouvre cette page dans <b>Chrome</b> ou <b>Edge</b> sur un ordinateur (ou Chrome sur Android) : <code>https://isod89.github.io/sloop3-fm1/</code>',
+  block: '<b>Ce navigateur ne peut pas installer SLOOP 3.</b> Ouvre cette page dans <b>Chrome</b> ou <b>Edge</b> sur un ordinateur (ou Chrome sur Android) : <code>https://johnowhitaker.github.io/sloop-jw/</code>',
   beta: 'Bêta publique', navGuide: 'Guide', navEditor: 'Éditeur web', navHelp: 'Aide', navBug: 'Signaler un bug',
-  heroBadge: 'Bêta publique · gratuit', heroTitle: 'Installe <span>SLOOP 3</span> sur ton FM-1',
+  heroBadge: 'Bêta publique · gratuit', heroTitle: 'Installe <span>SLOOP JW</span> sur ton FM-1',
   heroLead: 'SLOOP 3 fait du M-VAVE FM-1 une groovebox complète : batterie, basse, accords, mélodies et effets, avec un séquenceur qui boucle le tout. Cette page l\'installe pour toi, étape par étape, depuis ton navigateur.',
   fact1: 'Environ 10 minutes la première fois, 1 minute pour une mise à jour', fact2: 'Une sauvegarde complète avant toute écriture', fact3: 'Rien à installer sur ton ordinateur',
   heroCap: 'Le FM-1 avec SLOOP 3 (rendu 3D)',
   r1: 'Avant de commencer<small>Une bêta : ce que ça veut dire</small>', r2: 'Le filet de sécurité<small>m-bootloader, une fois</small>', r3: 'Connecter<small>MIDI MODE, USB</small>',
   r4: 'Sauvegarder<small>Ton FM-1, tel qu\'il est</small>', r5: 'Installer<small>Environ une minute</small>', r6: 'Jouer<small>Ta première minute</small>',
   h1: 'Avant de commencer', s1: 'SLOOP 3 est tout neuf. Voici à quoi t\'attendre, et ce qu\'il te faut.',
-  betaT: 'SLOOP 3 est une bêta publique', betaB: 'Il a été réécrit de zéro : un nouveau moteur de son, un nouveau séquenceur, une nouvelle interface. Il est testé sur de vrais FM-1 en ce moment, tu peux donc rencontrer des bugs. Garde des sauvegardes, et ne compte pas encore dessus sur scène. Quand quelque chose ne va pas, <a href="https://github.com/isod89/sloop3-fm1/issues/new/choose">dis-le-nous</a> : chaque retour l\'améliore.',
+  betaT: 'SLOOP 3 est une bêta publique', betaB: 'Il a été réécrit de zéro : un nouveau moteur de son, un nouveau séquenceur, une nouvelle interface. Il est testé sur de vrais FM-1 en ce moment, tu peux donc rencontrer des bugs. Garde des sauvegardes, et ne compte pas encore dessus sur scène. Quand quelque chose ne va pas, <a href="https://github.com/johnowhitaker/sloop-jw/issues/new/choose">dis-le-nous</a> : chaque retour l\'améliore.',
   stableT: 'Tu préfères la version éprouvée ?', stableB: 'SLOOP 2.8 reste disponible sur sa propre page : <a href="https://isod89.github.io/sloop-fm1/">isod89.github.io/sloop-fm1</a>. SLOOP 3 ne modifie jamais les données de SLOOP 2.8 : tu peux revenir en arrière à tout moment avec ta sauvegarde.',
   needT: 'Il te faut', need1: 'Un <b>M-VAVE FM-1</b> et un <b>câble USB de données</b> (un câble de charge seule ne marche pas), branché directement sur l\'ordinateur.',
   need2: '<b>Chrome</b> ou <b>Edge</b> sur Windows, macOS, Linux ou ChromeOS (ou Chrome sur Android).', need3: 'Le FM-1 alimenté par l\'USB tout du long.',
-  upT: 'Tu mets à jour depuis SLOOP 3.0 à 3.3.4 ?', upB: 'Depuis la 3.3.5, le FM-1 garde un projet, avec de la place pour le plus plein. Au premier démarrage, le plus récent de tes 8 projets est gardé. <b>Avant d\'installer :</b> ouvre l\'<a href="https://isod89.github.io/sloop3-fm1/editor.html">éditeur web</a>, Projets, <b>TOUT SAUVEGARDER</b>. L\'éditeur remet ensuite n\'importe lequel.',
+  upT: 'Tu mets à jour depuis SLOOP 3.0 à 3.3.4 ?', upB: 'Depuis la 3.3.5, le FM-1 garde un projet, avec de la place pour le plus plein. Au premier démarrage, le plus récent de tes 8 projets est gardé. <b>Avant d\'installer :</b> ouvre l\'<a href="editor.html">éditeur web</a>, Projets, <b>TOUT SAUVEGARDER</b>. L\'éditeur remet ensuite n\'importe lequel.',
   ack: 'Je comprends que SLOOP 3 est une bêta, que je l\'installe à mes risques, et que je garderai une sauvegarde de mon FM-1.',
   time1: 'L\'installation complète : environ 10 minutes la première fois.', cont: 'Continuer', back: '← Retour',
   h2: 'Le filet de sécurité : m-bootloader', s2: 'SLOOP 3 s\'installe par m-bootloader, un petit programme libre qui se place sous le firmware. Si une installation est interrompue, ton FM-1 ouvre un menu de secours au lieu de rester bloqué. Tu le mets en place une seule fois.',
@@ -454,7 +455,7 @@ fr: {
   f3T: 'Jouer en live', f3B: 'Tiens <kbd>FX</kbd> et joue une touche : un effet. Tiens <kbd>HOME</kbd> : ouvrir, nouveau et sauver s\'allument.',
   openEd: 'Ouvrir l\'éditeur web', readGuide: 'Lire le guide', report: 'Signaler un bug',
   from28T: 'Tu viens de SLOOP 2.8 ?', from28B: 'Au premier démarrage, SLOOP 3 ouvre ce que SLOOP 2.8 a laissé : tes sections deviennent des patterns, et tes presets, favoris, samples, kits SYN, banque FM6 et réglages suivent. Les données de SLOOP 2.8 sont seulement lues, jamais écrites.',
-  details: 'Détails techniques', helpT: 'Aide', helpS: 'Les réponses à ce qui peut mal se passer. Toujours bloqué ? <a href="https://github.com/isod89/sloop3-fm1/issues/new/choose">Demande dans les issues</a>.',
+  details: 'Détails techniques', helpT: 'Aide', helpS: 'Les réponses à ce qui peut mal se passer. Toujours bloqué ? <a href="https://github.com/johnowhitaker/sloop-jw/issues/new/choose">Demande dans les issues</a>.',
   q1: '« Aucun FM-1 trouvé »', a1: 'Vérifie que le FM-1 affiche MIDI MODE (étape 3) et que le câble transporte des données : essaie un autre câble ou port USB, sans hub. Ferme les autres applis MIDI (M-UPGRADE, éditeurs, logiciels de musique), puis clique de nouveau sur Connecter.',
   q2: '« Le FM-1 fait tourner un firmware »', a2: 'Il a démarré SLOOP, ou un autre firmware, au lieu du menu. Éteins-le, puis rallume-le en tenant <kbd>PLAY</kbd> environ une seconde. Si aucun menu n\'apparaît, m-bootloader n\'est pas encore installé (étape 2).',
   q3: 'L\'installation s\'est arrêtée en route', a3: 'Rien n\'est perdu. Rien n\'est effacé avant que tout le paquet soit vérifié. Si ça s\'arrête pendant l\'écriture, m-bootloader voit un firmware incomplet au démarrage suivant et ouvre son menu tout seul : recharge cette page et réinstalle.',

@@ -1,7 +1,7 @@
-#!/bin/sh
+#!/bin/bash
 # Build the firmware for flash: build/fw/fw.area, the plain application area the installer page encrypts and
 # installs through m-bootloader's MIDI mode.   fw/build.sh [LLVM_BIN]
-set -eu
+set -euo pipefail
 TC=${1:-${PI32V2_LLVM:-toolchain/bin}}
 O=build/fw; rm -rf $O; mkdir -p $O/o
 CF="${BOOT_DIAG:+-DBOOT_DIAG} -mcpu=ac791n -O2 -ffreestanding -fno-builtin -ffunction-sections -fdata-sections -Wall -Wextra -Wno-unused-parameter"
@@ -57,6 +57,7 @@ VER=$(sed -n 's/^#define VERSION "\([^"]*\)".*/\1/p' fw/main.c)   # (3.4.2: the 
 python3 tools/mkpage.py $O/fw.area "$VER" $O/installer-fm1.html
 python3 tools/mkeditor.py web/editor.html > /dev/null
 cp web/editor.html $O/editor-sloop3.html
+cp web/editor.html $O/editor.html
 # the page against a simulated m-bootloader: the package it serves, decrypted, is fw.area (tests/install_sim.js)
 node tests/install_sim.js $O/installer-fm1.html $O/fw.area | tail -1
 # the web editor's FM6 bank and SYN kits (tests/editor_test.js)
@@ -65,3 +66,4 @@ node tests/editor_test.js web/editor.html | tail -1
 if [ "${EDITOR_E2E:-1}" = 1 ] && [ -x build/twin ]; then node tests/editor_e2e.js web/editor.html build/e2e | tail -1; fi
 # the installer page in Chromium, as a user goes through it, in English and in French (tests/installer_e2e.js; INSTALLER_E2E=0 to skip)
 if [ "${INSTALLER_E2E:-1}" = 1 ]; then node tests/installer_e2e.js $O/installer-fm1.html build/inst-e2e | tail -1; fi
+shasum -a 256 "$O/fw.area" > "$O/verified.sha256"

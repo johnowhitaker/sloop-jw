@@ -1,3 +1,11 @@
+# SLOOP JW
+
+[Install JW](https://johnowhitaker.github.io/sloop-jw/) · [Web editor](https://johnowhitaker.github.io/sloop-jw/editor.html) · [Upstream](https://github.com/isod89/sloop3-fm1)
+
+Independent FM-1 fork based on SLOOP 3.4.4 beta. The first test firmware identifies itself as **3.4.4jw1**. The musical controls and audio engine are unchanged from 3.4.4. The installer embeds our own build. Use Chrome or Edge and m-bootloader MIDI MODE. Third-party firmware carries a risk of data loss or a failed boot.
+
+## Original SLOOP 3 notes and upstream links
+
 # SLOOP 3
 
 **A free groovebox firmware for the M-VAVE FM-1, rewritten from scratch.** Five tracks, 13 sound engines, 153
