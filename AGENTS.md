@@ -1,6 +1,6 @@
 # Working on SLOOP JW
 
-This is the FM-1 fork. Push changes to origin (johnowhitaker/sloop-jw). Upstream is isod89/sloop3-fm1. The installed base for JW1 is 3.4.4 beta.
+This is the FM-1 fork. Push changes to origin (johnowhitaker/sloop-jw). Upstream is isod89/sloop3-fm1. JW2 is based on 3.4.4 beta. The editor field guide lives in web/src/guide.js and guide.css. Check button combos against fw/main.c when changing the UI.
 
 ## Live sessions
 

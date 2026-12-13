@@ -74,7 +74,7 @@
 #include "../hal/fm1/uart.h"
 #include "../hal/fm1/irq.h"
 
-#define VERSION "3.4.4jw1"
+#define VERSION "3.4.4jw2"
 /* COLD: a function of the interface, run from the flash window (fw/ram.ld .xtext); never called while the window is
  * off (a save's flash work: fw/main.c's loop runs only the sound, the panel and the flash then) */
 #ifdef HOST
@@ -541,7 +541,9 @@ static void job_voices(uint32_t arg) { (void)arg; snd_render_voices(&S, &busB, 1
  * RATE, FILTER RESO), SEQ and SYSTEM (DRUM PREVIEW, 2ND CORE, MIDI LEARN CLEAR, HARDWARE CALIBRATION). Kept with the
  * projects (project_extra.home), taken at power-on only */
 enum { HS_ACCEL, HS_LIGHTS, HS_KEYS, HS_NOTES, HS_LOWCUT, HS_USB, HS_RATE, HS_RESO, HS_DPREV, HS_CORE2, HS_N };
-static uint8_t hs[HS_N] = { 1, 0, 0, 0, 0, 0, 0, 0, 0, 1 };
+/* JW: backlight all 14 controls by default, without giving the keyboard a
+ * background glow. Saved LIGHTS (including explicit OFF) still wins. */
+static uint8_t hs[HS_N] = { [HS_ACCEL] = 1, [HS_LIGHTS] = 3, [HS_CORE2] = 1 };
 static const uint8_t HS_MAX[HS_N] = { 1, 3, 3, 1, 1, 1, 2, 10, 1, 1 };
 static uint8_t cal_ok, cal_btn[14], cal_enc[7]; static int8_t cal_dir[7];   /* the calibration (panel_map) */
 static int home_sec, home_last = 1, home_key_used;     /* HOME held: the menu, sections 1..5 (the last one: home_last) */

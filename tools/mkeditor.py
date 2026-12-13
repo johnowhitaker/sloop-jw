@@ -4,7 +4,7 @@
 # that works opened from the disk, with nothing else). Written for this project.
 import os, sys
 SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'web', 'src')
-JS = ['core.js', 'live.js', 'sound.js', 'seq.js', 'mixer.js', 'library.js', 'files.js', 'kit.js', 'banks.js', 'main.js']
+JS = ['core.js', 'live.js', 'sound.js', 'seq.js', 'mixer.js', 'library.js', 'files.js', 'kit.js', 'banks.js', 'guide.js', 'main.js']
 def rd(n):
     with open(os.path.join(SRC, n), encoding='utf-8') as f: return f.read()
 def main():
@@ -13,7 +13,7 @@ def main():
     for bad in ('</script', '<!--'):
         assert bad not in js.lower(), bad
     html = ('<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
-            '<title>SLOOP 3 editor</title>\n<style>\n' + rd('editor.css') + '</style></head>\n<body>\n' + rd('body.html') +
+            '<title>SLOOP JW · FM-1 editor</title>\n<style>\n' + rd('editor.css') + rd('guide.css') + '</style></head>\n<body>\n' + rd('body.html') +
             '<script>\n"use strict";\n' + js + '</script></body></html>\n')
     with open(out, 'w', encoding='utf-8') as f: f.write(html)
     print('%s: %d bytes' % (out, len(html.encode())))

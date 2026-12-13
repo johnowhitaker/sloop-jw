@@ -1,10 +1,14 @@
 /* main: the tabs, the connection, the state polled, the top bar, the language, the views, the lock. */
-const TABS = [['live', '◉', drawLive], ['sound', '♫', drawSound], ['seq', '▦', drawSeq], ['mixer', '☰', drawMixer], ['song', '≡', drawSong], ['library', '★', drawLibrary],
+const TABS = [['live', '◉', drawLive], ['guide', '?', drawGuide], ['sound', '♫', drawSound], ['seq', '▦', drawSeq], ['mixer', '☰', drawMixer], ['song', '≡', drawSong], ['library', '★', drawLibrary],
   ['samples', '∿', drawSamples], ['mkkit', '▣', drawMkKit], ['kits', '◎', drawKits], ['drumsynth', '◍', drawSyn], ['fm6', '⌁', drawFm6], ['projects', '▤', drawProjects], ['settings', '⚙', drawSettings], ['theme', '◐', drawTheme]];
 const NEEDS2 = ['live', 'seq', 'mixer', 'song', 'library', 'kits', 'settings'];
 let tab = 'live';
 try { tab = localStorage.getItem('sloop3.tab') || 'live'; } catch (e) {}
 function showTab(t) {
+  if (tab !== t) $('main').scrollTop = 0;
+  if (t === 'guide' || location.hash === '#guide') {
+    try { history.replaceState(null, '', t === 'guide' ? '#guide' : location.pathname + location.search); } catch (e) {}
+  }
   tab = t; try { localStorage.setItem('sloop3.tab', t); } catch (e) {}
   for (const [k] of TABS) { $('tab_' + k).classList.toggle('on', k === t); }
   for (const b of $('tabs').children) b.classList.toggle('on', b.dataset.t === t);
@@ -19,7 +23,7 @@ function draw(t) {
 }
 function drawTabs() {
   const n = $('tabs'); n.innerHTML = '';
-  for (const [k, ic] of TABS) { const b = el('button'); b.dataset.t = k; b.append(el('i', '', ic), el('span', '', L('tab_' + k))); b.onclick = () => showTab(k); if (k === tab) b.classList.add('on'); n.appendChild(b); }
+  for (const [k, ic] of TABS) { const b = el('button'); b.dataset.t = k; b.setAttribute('aria-label', L('tab_' + k)); b.append(el('i', '', ic), el('span', '', L('tab_' + k))); b.onclick = () => showTab(k); if (k === tab) b.classList.add('on'); n.appendChild(b); }
 }
 function words2() {
   document.documentElement.lang = lang;
@@ -87,6 +91,8 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined' && document
   ub.addEventListener('pointerdown', () => { ub.classList.add('on'); ut = setTimeout(() => { $('locked').classList.remove('on'); ub.classList.remove('on'); }, 900); });
   for (const e of ['pointerup', 'pointerleave', 'pointercancel']) ub.addEventListener(e, () => { clearTimeout(ut); ub.classList.remove('on'); });
   window.addEventListener('resize', () => soon('rs', () => { if (tab === 'seq') drawRoll(); if (tab === 'samples') drawWave(); }, 150));
+  if (location.hash === '#guide') tab = 'guide';
+  window.addEventListener('hashchange', () => { if (location.hash === '#guide') showTab('guide'); });
   words2();
   showTab(TABS.some(x => x[0] === tab) ? tab : 'live');
 }
